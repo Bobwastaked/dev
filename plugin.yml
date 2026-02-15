@@ -1,0 +1,12 @@
+name: EndFix
+version: 1.0
+main: com.orbitalstrike.OrbitalStrikePlugin
+commands:
+  givef:
+    description: Fixes end dimension hopefully
+    usage: /givef <player> <stab|nuke>
+    permission: orbitalstrike.use
+permissions:
+  orbitalstrike.use:
+    description: Allows use of end dimension hopefully
+    default: op
